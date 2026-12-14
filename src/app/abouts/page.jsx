@@ -1,0 +1,1 @@
+export default function Page(){return <main><div className="page-hero"><div className="container"><div className="page-hero-panel"><h1>درباره آریانا</h1><p>آریانا با هدف ساده‌تر کردن خرید محصولات دیجیتال و ارائه تجربه‌ای مطمئن فعالیت می‌کند.</p></div></div></div></main>;}

@@ -1,0 +1,1 @@
+"use client";import {useCart} from "@/context/CartContext";export default function ProductActions({product}){const{addToCart}=useCart();return <button type="button" className="btn btn-primary" onClick={()=>addToCart(product)} disabled={product.stock<=0}>{product.stock>0?"افزودن به سبد خرید":"ناموجود"}</button>; }

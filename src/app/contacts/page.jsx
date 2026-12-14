@@ -1,0 +1,1 @@
+export default function Page(){return <main><div className="page-hero"><div className="container"><div className="page-hero-panel"><h1>تماس با آریانا</h1><p>برای پیگیری سفارش‌ها و دریافت راهنمایی، از راه‌های ارتباطی پشتیبانی استفاده کنید.</p></div></div></div></main>;}

@@ -1,0 +1,1 @@
+import Link from "next/link";export default function CTA(){return <section className="section"><div className="container"><div className="cta-panel"><h2>آماده یک خرید هوشمندانه هستید؟</h2><p>جدیدترین محصولات دیجیتال را در فروشگاه آریانا پیدا کنید.</p><Link href="/products" className="btn btn-light">شروع خرید</Link></div></div></section>; }
